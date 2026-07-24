@@ -49,4 +49,4 @@ More at **[punitmishra.com](https://punitmishra.com)**, including a technical bl
 
 ---
 
-<sub>UC Berkeley — B.S. EECS · SAP Security Certified</sub>
+<sub>UC Berkeley — B.S. EECS · SAP Security Expert</sub>
