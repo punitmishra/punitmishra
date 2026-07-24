@@ -1,46 +1,43 @@
 # Punit Mishra
 
-**Senior Software Engineer** · San Francisco Bay Area
+**Senior Machine Learning Expert & AI Tech Lead @ SAP** · San Francisco Bay Area
 
-Building production AI systems and scalable infrastructure at enterprise scale.
+Agents, inference, and multi-tenant platforms at enterprise scale.
 
 ---
 
 ### About
 
-12+ years architecting and shipping software — from silicon design to cloud-native microservices. Currently building AI/ML infrastructure at SAP, serving Fortune 500 customers globally.
+Applied AI engineer and technical leader with **14+ years** taking machine learning from prototype to
+dependable production. Not just an architect — I implement, deploy, and own systems end to end, from
+agent runtimes and LLM inference pipelines through **GPU deployment on custom H100 clusters**. In SAP
+CX Data & AI I lead a team of thirteen *and personally build* the agent orchestration, memory,
+multi-model serving, and multi-tenant infrastructure beneath our LLM products.
 
-**Focus areas:** AI/ML Systems · Distributed Architecture · Performance Engineering
-
----
-
-### What I'm Working On
-
-- **AI Infrastructure** — LLM integration, vector search, multi-agent systems with LangGraph
-- **Platform Engineering** — Kubernetes, observability, cost optimization
-- **Open Source** — Developer tools and technical writing
+**Focus:** Agent platforms (LangGraph, MCP) · LLM serving & evaluation · Vector search / RAG · Distributed inference (Ray, H100) · AI security
 
 ---
 
 ### Tech Stack
 
 ```
-Languages    Python · TypeScript · Rust · Java · Go
-AI/ML        LangGraph · FAISS · RAG · Embeddings · PyTorch
-Backend      Node.js · FastAPI · PostgreSQL · Redis · Kafka
-Infra        AWS · Kubernetes · Docker · Terraform
+Languages    Python · Rust · TypeScript · Java · SQL
+AI / Agents  LangGraph · LangChain · MCP · RAG · NL-to-SQL · PyTorch
+Serving      Ray · custom H100 clusters · self-hosted LLM/embeddings · Knative/KServe
+Infra        Kubernetes · Kyma/Gardener · Istio · Argo/GitOps · Docker · gRPC
+Data         PostgreSQL · SAP HANA · Qdrant · FAISS · Kafka
 ```
 
 ---
 
-### Writing
+### Building
 
-I write about building production systems at [punitmishra.com/blog](https://punitmishra.com/#/blog)
+- **[CoViber](https://github.com/punitmishra/coviber)** — local-first memory for LLMs over MCP: a live work graph, urgency triage, and semantic memory that never leaves your machine
+- **[Vaultic](https://github.com/punitmishra/vaultic)** — hardware-backed (FIDO2/YubiKey) password manager in Rust; one vault format across CLI, TUI, daemon, GUI, and an MCP server
+- **[Shield AI](https://github.com/punitmishra/shield-ai)** — AI-powered DNS filtering with real-time threat detection
+- **[Railroad Arcade](https://github.com/punitmishra/railroad-arcade)** — full-stack IoT (Next.js + Rust on a Raspberry Pi) that drives a real HO-scale model railroad, plus its [ESP32-C3 firmware](https://github.com/punitmishra/esp32-firmware)
 
-Recent articles:
-- [Multi-Agent AI Systems: Patterns and Pitfalls](https://punitmishra.com/#/blog/multi-agent-orchestration)
-- [Scaling Vector Search: From Prototype to Production](https://punitmishra.com/#/blog/vector-databases-scale)
-- [Kubernetes in Production: What They Don't Tell You](https://punitmishra.com/#/blog/kubernetes-production)
+More at **[punitmishra.com](https://punitmishra.com)**, including a technical blog and project case studies.
 
 ---
 
@@ -48,8 +45,8 @@ Recent articles:
 
 [![Website](https://img.shields.io/badge/Website-punitmishra.com-blue?style=flat-square)](https://punitmishra.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mishrapunit-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/mishrapunit)
-[![Email](https://img.shields.io/badge/Email-contact%40punitmishra.com-red?style=flat-square)](mailto:contact@punitmishra.com)
+[![Email](https://img.shields.io/badge/Email-punit.mishra09%40gmail.com-red?style=flat-square&logo=gmail)](mailto:punit.mishra09@gmail.com)
 
 ---
 
-<sub>UC Berkeley · AWS Solutions Architect · Kubernetes Administrator (CKA)</sub>
+<sub>UC Berkeley — B.S. EECS · SAP Security Certified</sub>
